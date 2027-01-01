@@ -25,7 +25,6 @@ import { RemoveOrderItemDto } from './dto/remove-order-item.dto';
 import { UpdateCartItemDto } from './dto/update-cart-item.dto';
 import { UpdateOrderItemDto } from './dto/update-order-item.dto';
 import { UpdateOrderStatusDto } from './dto/update-order-status.dto';
-import { OrdersQueryDto } from './dto/orders-query.dto';
 import {
   OrderCancelledEvent,
   OrderConfirmedEvent,
