@@ -23,7 +23,7 @@ import { PaginationQueryDto } from '../common/dto/pagination-query.dto';
 import { paginateArray } from '../common/utils/pagination';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
-import { OrderStatus, OrderType, UserRole } from '../common/constants/domain-enums';
+import { UserRole } from '../common/constants/domain-enums';
 import { CurrentUser } from '../common/decorators/current-user.decorator';
 import { Roles } from '../common/decorators/roles.decorator';
 import { AddCartItemDto } from './dto/add-cart-item.dto';
@@ -33,7 +33,6 @@ import { RemoveOrderItemDto } from './dto/remove-order-item.dto';
 import { UpdateCartItemDto } from './dto/update-cart-item.dto';
 import { UpdateOrderItemDto } from './dto/update-order-item.dto';
 import { UpdateOrderStatusDto } from './dto/update-order-status.dto';
-import { OrdersQueryDto } from './dto/orders-query.dto';
 import {
   ApiContractErrors,
   ApiContractListOk,
